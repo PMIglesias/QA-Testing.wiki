@@ -1,4 +1,4 @@
-[[images/hystrix-logo-tagline-640.png]]
+[[![image](https://github.com/PMIglesias/QA-Testing/assets/109767117/0fd5498a-e747-4567-b6d1-45be11094569)]]
 
 1. <a href="#what">What Is Hystrix?</a>
 1. <a href="#purpose">What Is Hystrix For?</a>
