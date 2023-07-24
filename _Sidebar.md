@@ -1,10 +1,10 @@
 ### Introducción al Desarrollo Web
 
-###   
+  
 
 #### Introducción al Desarrollo Web & HTML
 
-####   
+  
 
 ##### ¡Te damos la bienvenida!
 
@@ -24,11 +24,11 @@
 
 ##### Mapa de conceptos vistos y encuesta final
 
-#####   
+  
 
 #### Introducción a CSS
 
-####   
+  
 
 ##### Introducción a CSS
 
@@ -50,11 +50,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Maquetación y diseño en CSS
 
-####   
+  
 
 ##### Introducción a diseño y maquetación con CSS
 
@@ -76,11 +76,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Introducción a JavaScript
 
-####   
+  
 
 ##### Introducción a JavaScript
 
@@ -106,11 +106,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Integrando JavaScript en el sitio web
 
-####   
+  
 
 ##### Introducción a Integrando Javascript en el sitio web
 
@@ -134,11 +134,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### A practicar
 
-####   
+  
 
 ##### Introducción
 
@@ -160,11 +160,11 @@
 
 ##### Resolución de ejercicios
 
-#####   
+  
 
 #### Creación de una barra de navegación responsive
 
-####   
+  
 
 ##### Introducción a creación de una barra de navegación responsive
 
@@ -186,11 +186,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Optimización del contenido y estructura del sitio
 
-####   
+  
 
 ##### Introducción a optimización del contenido y estructura del sitio
 
@@ -206,11 +206,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Creación de portfolio en Github y subida del sitio a Github Pages
 
-####   
+  
 
 ##### Introducción
 
@@ -226,11 +226,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### A practicar
 
-####   
+  
 
 ##### Introducción
 
@@ -242,15 +242,15 @@
 
 ##### Fin de la clase
 
-#####   
+  
 
 #### Evaluación general
 
-####   
+  
 
 ##### Evaluación Integradora
 
-#####   
+  
 
 #### Introducción a versiones de un sitio con ChatGPT
 
@@ -270,15 +270,15 @@
 
 ##### Despedida
 
-#####   
+  
 
 ### Sistema de control de versiones
 
-###   
+  
 
 #### Introducción a Git.
 
-####   
+  
 
 ##### Introducción
 
@@ -298,11 +298,11 @@
 
 ##### Mapa de conceptos
 
-#####   
+  
 
 #### Resolución de conflictos
 
-####   
+  
 
 ##### Introducción
 
@@ -320,11 +320,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Git & GitHub: Repositorios y colaboración en proyectos
 
-####   
+  
 
 ##### Introducción
 
@@ -340,11 +340,11 @@
 
 ##### Mapa de conceptos vistos
 
-#####   
+  
 
 #### Colaboración y buenas prácticas
 
-####   
+  
 
 ##### Introducción
 
@@ -366,23 +366,23 @@
 
 ##### Evaluación integradora
 
-#####   
+  
 
 ### Recuperatorio sistema de control de versiones
 
-###   
+  
 
 #### Recuperatorio Sistema de control de versiones
 
 ##### Recuperatorio
 
-#####   
+  
 
 ### JAVA  
 
 #### 1.1 Primeros pasos con Java
 
-####   
+  
 
 ##### Introducción
 
@@ -390,53 +390,53 @@
 
 ##### Programas y tipos de datos
 
-#####   
+  
 
 #### 1.2 Primeros pasos con Java
 
-####   
+  
 
 ##### Scanner, operaciones y operadores
 
-#####   
+  
 
 #### 1.3 Primeros Pasos con Java - Desafíos
 
-####   
+  
 
 ##### Desafíos en Java
 
-#####   
+  
 
 #### 2.1 Estructuras de control
 
-####   
+  
 
 ##### Introducción
 
 ##### Estructuras de control: If, If-else y Switch
 
-#####   
+  
 
 #### 2.2 Estructuras de control
 
-####   
+  
 
 ##### Estructura de control: Try-catch || Clase String & Math
 
-#####   
+  
 
 #### 2.3 Estructuras de control - Desafíos
 
-####   
+  
 
 ##### Desafíos
 
-#####   
+  
 
 #### 3.1 Bucles y Arrays
 
-####   
+  
 
 ##### Introducción
 
@@ -444,21 +444,21 @@
 
 ##### Bucles
 
-#####   
+  
 
 #### 3.2 Bucles y Arrays
 
-####   
+  
 
 ##### Recorrer Arrays
 
 ##### While / Do While
 
-#####   
+  
 
 #### 3.3 Bucles y Arrays - Desafíos
 
-####   
+  
 
 ##### Clase Arrays
 
@@ -466,161 +466,161 @@
 
 ##### Desafíos
 
-#####   
+  
 
 #### 4.1 Repaso estructuras y bucles
 
-####   
+  
 
 ##### Ejercicios I
 
-#####   
+  
 
 #### 4.2 Repaso estructuras y bucles
 
-####   
+  
 
 ##### Ejercicios II
 
-#####   
+  
 
 #### 4.3 Repaso estructuras y bucles
 
-####   
+  
 
 ##### Ejercicios III
 
-#####   
+  
 
 #### 5.1 Matrices
 
-####   
+  
 
 ##### Introducción
 
 ##### Matrices
 
-#####   
+  
 
 #### 5.2 Práctica Matrices
 
-####   
+  
 
 ##### Ejercicios Matrices I
 
-#####   
+  
 
 #### 5.3 Práctica Matrices
 
-####   
+  
 
 ##### Ejercicios Matrices II
 
-#####   
+  
 
 #### 5.4 Practica Matrices
 
-####   
+  
 
 ##### Ejercicios Matrices III
 
-#####   
+  
 
 #### 5.5 Práctica Matrices
 
-####   
+  
 
 ##### Ejercicios Matrices IV
 
-#####   
+  
 
 #### 5.6 Práctica Matrices
 
-####   
+  
 
 ##### Ejercicios Matrices V
 
-#####   
+  
 
 #### 6.1 Métodos
 
-####   
+  
 
 ##### Introducción
 
 ##### Ejercicios Métodos I
 
-#####   
+  
 
 #### 6.2 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos II
 
-#####   
+  
 
 #### 6.3 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos III
 
-#####   
+  
 
 #### 6.4 Práctica Métodos
 
-####   
+  
 
 ##### Debugger
 
 ##### Ejercicios Métodos IV
 
-#####   
+  
 
 #### 6.5 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos V
 
-#####   
+  
 
 #### 6.6 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos VI
 
-#####   
+  
 
 #### 6.7 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos VII
 
-#####   
+  
 
 #### 6.8 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos VIII
 
-#####   
+  
 
 #### 6.9 Práctica Métodos
 
-####   
+  
 
 ##### Ejercicios Métodos IX
 
-#####   
+  
 
 #### 7.1 Testing
 
-####   
+  
 
 ##### Introducción
 
@@ -628,75 +628,75 @@
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.2 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.3 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.4 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.5 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.6 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.7 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.8 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 7.9 Práctica Testing
 
-####   
+  
 
 ##### Ejercicios Testing
 
-#####   
+  
 
 #### 8.1 Maven
 
-####   
+  
 
 ##### Introducción
 
@@ -704,245 +704,245 @@
 
 ##### Práctica Maven
 
-#####   
+  
 
 #### 8.2 Práctica Maven
 
-####   
+  
 
 ##### Práctica Maven
 
-#####   
+  
 
 #### 8.3 Práctica Maven
 
-####   
+  
 
 ##### Práctica Maven
 
-#####   
+  
 
 ### JAVA POO
 
-###   
+  
 
 #### Programación orientada a objetos
 
-####   
+  
 
 ##### Introducción
 
 ##### Objetos personalizados
 
-#####   
+  
 
 #### Práctica - POO
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica POO
 
-#####   
+  
 
 #### Práctica - POO
 
-####   
+  
 
 ##### Práctica POO
 
-#####   
+  
 
 #### Asociación de objetos
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica - Asociación de objetos
 
-#####   
+  
 
 #### Principios SOLID I
 
-####   
+  
 
 ##### Introducción
 
 ##### Patrón experto
 
-#####   
+  
 
 #### Principios SOLID II
 
-####   
+  
 
 ##### Patrón experto
 
-#####   
+  
 
 #### Principios SOLID III
 
-####   
+  
 
 ##### Patrón experto
 
-#####   
+  
 
 #### Enums
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica Enums
 
-#####   
+  
 
 #### Mockito
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica Mockito
 
-#####   
+  
 
 #### Herencia
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica Herencia
 
-#####   
+  
 
 #### Práctica Herencia I
 
-####   
+  
 
 ##### Ejercicios Herencia I
 
-#####   
+  
 
 #### Práctica Herencia II
 
-####   
+  
 
 ##### Ejercicios herencia II
 
-#####   
+  
 
 #### Interfaces
 
-####   
+  
 
 ##### Introducción
 
 ##### Ejercicio interfaces
 
-#####   
+  
 
 #### Práctica interfaces I
 
-####   
+  
 
 ##### Ejercicio interfaces I
 
-#####   
+  
 
 #### Práctica interfaces II
 
-####   
+  
 
 ##### Ejercicio interfaces II
 
-#####   
+  
 
 #### Excepciones
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica excepciones
 
-#####   
+  
 
 #### Genéricos I
 
-####   
+  
 
 ##### Introducción
 
 ##### Práctica Genéricos
 
-#####   
+  
 
 #### Genéricos II
 
-####   
+  
 
 ##### Práctica Genéricos II
 
-#####   
+  
 
 #### Time API
 
-####   
+  
 
 ##### Introducción
 
 ##### Ejercicios Time API
 
-#####   
+  
 
 #### Práctica Time API I
 
-####   
+  
 
 ##### Práctica Time API I
 
-#####   
+  
 
 #### Práctica Time API II
 
-####   
+  
 
 ##### Práctica Time API II
 
-#####   
+  
 
 #### Práctica Time API III
 
-####   
+  
 
 ##### Práctica Time API III
 
-#####   
+  
 
 #### Práctica Time API IV
 
-####   
+  
 
 ##### Práctica Time API IV
 
-#####   
+  
 
 #### Práctica Time API V
 
-####   
+  
 
 ##### Práctica Time API V
 
-#####   
+  
 
 #### Java Collections Framework
 
-####   
+  
 
 ##### Introducción
 
@@ -950,71 +950,71 @@
 
 ##### Soluciones
 
-#####   
+  
 
 #### Práctica Java Collections Framework I
 
-####   
+  
 
 ##### Ejercicios Collections
 
 ##### Soluciones
 
-#####   
+  
 
 #### Práctica Java Collections Framework II
 
-####   
+  
 
 ##### Ejercicios Collections
 
-#####   
+  
 
 #### Práctica Java Collections Framework III
 
-####   
+  
 
 ##### Ejercicios Collections
 
 ##### Estructuras de datos
 
-#####   
+  
 
 #### Práctica Java Collections Framework IV
 
-####   
+  
 
 ##### Ejercicios Collections
 
 ##### Estructuras de datos
 
-#####   
+  
 
 #### Práctica Java Collections Framework V
 
-####   
+  
 
 ##### Ejercicios Collections
 
 ##### Estructuras de datos
 
-#####   
+  
 
 #### Evaluación Integradora Java POO
 
-####   
+  
 
 ##### ¡Conquista el último desafío!
 
-#####   
+  
 
 ### Principios de Testing Automation
 
-###   
+  
 
 #### Introducción a Automation
 
-####   
+  
 
 ##### Encuesta
 
@@ -1024,43 +1024,43 @@
 
 ##### Debate I
 
-#####   
+  
 
 #### Práctica Automation I - Fundamental
 
-####   
+  
 
 ##### Desafío I - Fundamental
 
-#####   
+  
 
 #### Práctica Automation II - Perfeccionamiento
 
-####   
+  
 
 ##### Desafío II - Perfeccionamiento
 
 ##### Desafío III – Perfeccionamiento
 
-#####   
+  
 
 ### Web Automation: Fundamentos
 
-###   
+  
 
 #### Introducción a Web Automation I
 
-####   
+  
 
 ##### Objetivo
 
 ##### Configuración de Selenium en Visual Studio Code
 
-#####   
+  
 
 #### Introducción a Web Automation II
 
-####   
+  
 
 ##### Introducción a Selenium
 
@@ -1070,19 +1070,19 @@
 
 ##### Práctica III - Perfeccionamiento
 
-#####   
+  
 
 #### Introducción a Web Automation III
 
-####   
+  
 
 ##### Práctica Integradora - Perfeccionamiento
 
-#####   
+  
 
 #### Web Locators & Elementos Web I
 
-####   
+  
 
 ##### Objetivos del encuentro
 
@@ -1098,31 +1098,31 @@
 
 ##### Integración
 
-#####   
+  
 
 #### Driver Actions & Waits
 
-####   
+  
 
 #### Assertions
 
-####   
+  
 
 #### POM / Page Factory
 
-####   
+  
 
 #### Alertas, Iframes & Dropdowns
 
-####   
+  
 
 ### Automation en Mobile
 
-###   
+  
 
 ### Testing Automatizado de API
 
-###   
+  
 
 ### Serenity + Screenplay
 
