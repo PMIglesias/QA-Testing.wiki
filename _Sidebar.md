@@ -1,1 +1,1 @@
-.
+<a href="https://github.com/Netflix/Hystrix/wiki">Home</a>
